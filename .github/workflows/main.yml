@@ -39,7 +39,10 @@ jobs:
           cp -R /home/forconan/.conan /github/home/.conan
 
       - name: Create virtual environment
-        run: python3 -m venv .venv
+        run: |
+          apt-get update
+          apt-get install -y python3-venv
+          python3 -m venv .venv
 
       - name: run tests sprint1 sum
         run: |
@@ -109,7 +112,10 @@ jobs:
           cp -R /home/forconan/.conan /github/home/.conan
 
       - name: Create virtual environment
-        run: python3 -m venv .venv
+        run: |
+          apt-get update
+          apt-get install -y python3-venv
+          python3 -m venv .venv
 
       - name: run tests sprint2 static_content
         run: |
@@ -170,7 +176,10 @@ jobs:
           pip show pytest
 
       - name: Create virtual environment
-        run: python3 -m venv .venv
+        run: |
+          apt-get update
+          apt-get install -y python3-venv
+          python3 -m venv .venv
 
       - name: run tests sprint3 instrumentation
         run: |
@@ -287,7 +296,10 @@ jobs:
           pip show pytest
 
       - name: Create virtual environment
-        run: python3 -m venv .venv
+        run: |
+          apt-get update
+          apt-get install -y python3-venv
+          python3 -m venv .venv
 
       - name: run tests sprint4 state_serialization
         run: |
@@ -378,7 +390,10 @@ jobs:
           cp -R /home/forconan/.conan /github/home/.conan
 
       - name: Create virtual environment
-        run: python3 -m venv .venv
+        run: |
+          apt-get update
+          apt-get install -y python3-venv
+          python3 -m venv .venv
 
       - name: run tests sprint4 db_of_books
         run: |
