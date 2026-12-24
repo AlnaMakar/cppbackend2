@@ -38,6 +38,9 @@ jobs:
           pip install -U conan==1.66.0
           cp -R /home/forconan/.conan /github/home/.conan
 
+      - name: Create virtual environment
+        run: python3 -m venv .venv
+
       - name: run tests sprint1 sum
         run: |
           cd cpp-backend-tests-practicum/scripts/sprint1
@@ -105,6 +108,9 @@ jobs:
           pip install -U conan==1.66.0
           cp -R /home/forconan/.conan /github/home/.conan
 
+      - name: Create virtual environment
+        run: python3 -m venv .venv
+
       - name: run tests sprint2 static_content
         run: |
           cd cpp-backend-tests-practicum/scripts/sprint2
@@ -112,7 +118,8 @@ jobs:
 
       - name: run tests sprint2 logger
         run: |
-          ./cpp-backend-tests-practicum/scripts/sprint2/logger/run.sh
+          cd cpp-backend-tests-practicum/scripts/sprint2
+          ./logger/run.sh
 
       - name: run tests sprint2 server_logging
         run: |
@@ -161,6 +168,9 @@ jobs:
           pip install -U conan==1.66.0
           pip install -r requirements.txt
           pip show pytest
+
+      - name: Create virtual environment
+        run: python3 -m venv .venv
 
       - name: run tests sprint3 instrumentation
         run: |
@@ -276,6 +286,9 @@ jobs:
           pip install -r requirements.txt
           pip show pytest
 
+      - name: Create virtual environment
+        run: python3 -m venv .venv
+
       - name: run tests sprint4 state_serialization
         run: |
           cd cpp-backend-tests-practicum/scripts/sprint4
@@ -363,6 +376,9 @@ jobs:
       - name: Install dependencies
         run: |
           cp -R /home/forconan/.conan /github/home/.conan
+
+      - name: Create virtual environment
+        run: python3 -m venv .venv
 
       - name: run tests sprint4 db_of_books
         run: |
