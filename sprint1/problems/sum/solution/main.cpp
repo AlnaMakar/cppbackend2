@@ -1,7 +1,10 @@
 #include <iostream>
-
-int main() {
-    int x, y;
-    std::cin >> x >> y;
-    // Выведите сумму чисел x и y в std::cout.
+using namespace std;
+int main () {
+    int a, b;
+    cin >> a;
+    cin >> b;
+    int sum = a + b;
+    cout << sum << endl;
+    return 0;
 }
